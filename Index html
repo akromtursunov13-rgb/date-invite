@@ -1,0 +1,103 @@
+index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#12050a">
+
+  <title>For Xadicha ❤️</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Background effects -->
+  <div class="grain"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <div id="particles"></div>
+
+  <!-- Main invitation -->
+  <main class="invitation" id="invitation">
+
+    <div class="eyebrow">
+      A little question for you
+    </div>
+
+    <div class="divider"></div>
+
+    <h1>
+      Xadicha<span>,</span>
+    </h1>
+
+    <p class="intro">
+      There’s something I’ve been meaning to ask you.
+    </p>
+
+    <h2>
+      Will you go on a date with me?
+    </h2>
+
+    <div class="buttons" id="buttons">
+
+      <button class="yes-button" id="yesButton">
+        YES, I WILL
+        <span>♥</span>
+      </button>
+
+      <button class="no-button" id="noButton">
+        NO
+      </button>
+
+    </div>
+
+    <p class="hint" id="hint">
+      Take your time… but choose wisely.
+    </p>
+
+  </main>
+
+
+  <!-- Success screen -->
+  <section class="success hidden" id="success">
+
+    <div class="success-card">
+
+      <div class="small-text">
+        I was hoping you'd say that.
+      </div>
+
+      <div class="big-heart">
+        ♥
+      </div>
+
+      <h3>
+        Xadicha,<br>
+        it's a date.
+      </h3>
+
+      <p>
+        I'll see you soon. ❤️
+      </p>
+
+      <button class="replay-button" id="replayButton">
+        REPLAY
+      </button>
+
+    </div>
+
+  </section>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
